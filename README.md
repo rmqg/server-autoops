@@ -1,5 +1,7 @@
 # server-autoops
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 > **难度和用时**
 > - **离线演示**：约 5 分钟，不要账号、不要 root、不要 Docker、不联网（下面「快速开始」第 1 步）。
 > - **第一次自动修复（入门演练）**：约 15 分钟，需要会用 SSH 登录服务器、复制粘贴命令；不需要模型账号。跟着 [docs/QUICKSTART.md](docs/QUICKSTART.md) 一步一步做。
@@ -114,4 +116,4 @@ gh attestation verify server-autoops-0.1.0.tar.gz --repo rmqg/server-autoops
 
 ## 许可证
 
-MIT，见 [LICENSE](LICENSE)。第三方组件见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。漏洞报告方式见 [SECURITY.md](SECURITY.md)。
+MITNC-1.0（MIT + NO CLAUDE License），见 [LICENSE](LICENSE)。第三方组件见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。漏洞报告方式见 [SECURITY.md](SECURITY.md)。

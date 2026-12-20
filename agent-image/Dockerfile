@@ -16,7 +16,7 @@ ENV PATH="/opt/dsh/node_modules/.bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/u
     DSH_TELEMETRY_DISABLED=1
 LABEL org.opencontainers.image.title="server-autoops-agent" \
       org.opencontainers.image.description="Headless dsh with only the server-autoops ops tool (tool set is enforced by the runner profile)" \
-      org.opencontainers.image.licenses="MIT" \
+      org.opencontainers.image.licenses="LicenseRef-MITNC-1.0" \
       io.github.rmqg.server-autoops.image="agent" \
       com.docker.compose.project="" com.docker.compose.service="" com.docker.compose.version=""
 USER node
